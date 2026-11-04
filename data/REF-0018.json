@@ -1,0 +1,26 @@
+{
+  "financials": {
+    "advanced": "",
+    "advanced_note": "",
+    "cash_paid": "",
+    "due_amount": "81000.00",
+    "grand_total": "81000.00"
+  },
+  "items": [
+    {
+      "description": "শাহ সিমেন্ট স্পেশাল",
+      "quantity": "150",
+      "rate": "540",
+      "sl": 1,
+      "total": "81000.00"
+    }
+  ],
+  "meta": {
+    "date": "04/11/2026",
+    "in_words": "একাশি হাজার টাকা মাত্র।",
+    "invoice_type": "Master Enterprise Pad",
+    "location": "রানিপুর, ভবানিপুর, জয়দেবপুর।",
+    "ref_no": "0018"
+  },
+  "updated_at": "2026-11-04T06:46:38.117Z"
+}
