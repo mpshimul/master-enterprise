@@ -3,8 +3,8 @@
     "advanced": "",
     "advanced_note": "",
     "cash_paid": "",
-    "due_amount": "148960.00",
-    "grand_total": "148960.00"
+    "due_amount": "147547.00",
+    "grand_total": "147547.00"
   },
   "items": [
     {
@@ -17,17 +17,17 @@
     {
       "description": "৩/৪ ডাউন পাথর (ভুটান এল সি)  (সিএফটি)",
       "quantity": "471",
-      "rate": "210",
+      "rate": "207",
       "sl": 2,
-      "total": "98910.00"
+      "total": "97497.00"
     }
   ],
   "meta": {
     "date": "04/11/2026",
-    "in_words": "এক লক্ষ আটচল্লিশ হাজার নয় শত ষাট টাকা মাত্র।",
+    "in_words": "এক লক্ষ সাতচল্লিশ হাজার পাঁচ শত সাতচল্লিশ টাকা মাত্র।",
     "invoice_type": "Master Enterprise Pad",
     "location": "শরিফ বাজার, বাউনি, শ্রীপুর।",
     "ref_no": "1719"
   },
-  "updated_at": "2026-11-04T06:54:12.668Z"
+  "updated_at": "2026-11-04T07:24:16.288Z"
 }
