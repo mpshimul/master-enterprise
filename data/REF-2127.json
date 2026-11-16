@@ -1,0 +1,40 @@
+{
+  "financials": {
+    "advanced": "",
+    "advanced_note": "",
+    "cash_paid": "",
+    "due_amount": "340257.30",
+    "grand_total": "340257.30"
+  },
+  "items": [
+    {
+      "description": "বিটি বালি (গাড়ি)",
+      "quantity": "7",
+      "rate": "8100",
+      "sl": 1,
+      "total": "56700.00"
+    },
+    {
+      "description": "বালি ভরাট  লেবার খরচ গাড়ি চুক্তি",
+      "quantity": "7",
+      "rate": "3000",
+      "sl": 2,
+      "total": "21000.00"
+    },
+    {
+      "description": "VSL রড ১৬ মিলি, ১০ মিলি",
+      "quantity": "3017.9",
+      "rate": "87",
+      "sl": 3,
+      "total": "262557.30"
+    }
+  ],
+  "meta": {
+    "date": "16/11/2026",
+    "in_words": "তিন লক্ষ চল্লিশ হাজার দুই শত সাতান্ন টাকা এবং ত্রিশ পয়সা মাত্র।",
+    "invoice_type": "Master Enterprise Pad",
+    "location": "রানিপুর, ভবানিপুর, সদর।",
+    "ref_no": "2127"
+  },
+  "updated_at": "2026-11-16T05:05:06.973Z"
+}
