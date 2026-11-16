@@ -1,0 +1,47 @@
+{
+  "financials": {
+    "advanced": "",
+    "advanced_note": "",
+    "cash_paid": "",
+    "due_amount": "298595.00",
+    "grand_total": "298595.00"
+  },
+  "items": [
+    {
+      "description": "৩/৪ ডাউন পাথর ( ভুটান এলসি) সিএফটি",
+      "quantity": "463",
+      "rate": "207",
+      "sl": 1,
+      "total": "95841.00"
+    },
+    {
+      "description": "সিলেকশন বালি (সিলেট বালি) সিএফটি",
+      "quantity": "455",
+      "rate": "110",
+      "sl": 2,
+      "total": "50050.00"
+    },
+    {
+      "description": "শাহ স্পেশাল সিমেন্ট  (বস্তা)",
+      "quantity": "100",
+      "rate": "550",
+      "sl": 3,
+      "total": "55000.00"
+    },
+    {
+      "description": "৩/৪ ডাউন পাথর ( ভুটান এলসি) সিএফটি",
+      "quantity": "472",
+      "rate": "207",
+      "sl": 4,
+      "total": "97704.00"
+    }
+  ],
+  "meta": {
+    "date": "16/11/2026",
+    "in_words": "দুই লক্ষ আটানব্বই হাজার পাঁচ শত পঁচানব্বই টাকা মাত্র।",
+    "invoice_type": "Master Enterprise Pad",
+    "location": "শারিফ বাজার, বাউনি,শ্রীপুর। ",
+    "ref_no": "2031"
+  },
+  "updated_at": "2026-11-16T04:51:30.187Z"
+}
