@@ -1,0 +1,40 @@
+{
+  "financials": {
+    "advanced": "",
+    "advanced_note": "",
+    "cash_paid": "",
+    "due_amount": "235290.00",
+    "grand_total": "235290.00"
+  },
+  "items": [
+    {
+      "description": "শাহ সিমেন্ট স্পেশাল (বস্তা)",
+      "quantity": "200",
+      "rate": "550",
+      "sl": 1,
+      "total": "110000.00"
+    },
+    {
+      "description": "৮/৫ পাথর ১৬ মিলি (ভুটান এল সি)   সিএফটি",
+      "quantity": "470",
+      "rate": "207",
+      "sl": 2,
+      "total": "97290.00"
+    },
+    {
+      "description": "মোটা  প্লাস্টার বালি  ( গাড়ি)",
+      "quantity": "2",
+      "rate": "14000",
+      "sl": 3,
+      "total": "28000.00"
+    }
+  ],
+  "meta": {
+    "date": "22/11/2026",
+    "in_words": "দুই লক্ষ পঁয়ত্রিশ হাজার দুই শত নব্বই টাকা মাত্র।",
+    "invoice_type": "Master Enterprise Pad",
+    "location": "রানিপুর, ভবানিপুর",
+    "ref_no": "3234"
+  },
+  "updated_at": "2026-11-22T04:13:13.472Z"
+}
