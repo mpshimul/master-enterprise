@@ -1,0 +1,33 @@
+{
+  "financials": {
+    "advanced": "",
+    "advanced_note": "",
+    "cash_paid": "",
+    "due_amount": "70743.00",
+    "grand_total": "70743.00"
+  },
+  "items": [
+    {
+      "description": "সিলেকশন বালি (সিলেট বালি) সি.এফ.টি",
+      "quantity": "438",
+      "rate": "110",
+      "sl": 1,
+      "total": "48180.00"
+    },
+    {
+      "description": "পাথর ৩/৪ ডাউন (সিএফটি)",
+      "quantity": "109",
+      "rate": "207",
+      "sl": 2,
+      "total": "22563.00"
+    }
+  ],
+  "meta": {
+    "date": "29/11/2026",
+    "in_words": "সত্তর হাজার সাত শত তেতচল্লিশ টাকা মাত্র।",
+    "invoice_type": "Master Enterprise Pad",
+    "location": "শরিফ বাজার, বাউনি, শ্রীপুর।",
+    "ref_no": "4041"
+  },
+  "updated_at": "2026-11-28T13:42:50.625Z"
+}
