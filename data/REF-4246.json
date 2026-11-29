@@ -3,8 +3,8 @@
     "advanced": "",
     "advanced_note": "",
     "cash_paid": "",
-    "due_amount": "289361.00",
-    "grand_total": "289361.00"
+    "due_amount": "300261.00",
+    "grand_total": "300261.00"
   },
   "items": [
     {
@@ -22,18 +22,18 @@
       "total": "87522.00"
     },
     {
-      "description": "বিডি বালি ২ গাড়ি",
-      "quantity": "2",
+      "description": "বিডি বালি  (গাড়ি)",
+      "quantity": "3",
       "rate": "8100",
       "sl": 3,
-      "total": "16200.00"
+      "total": "24300.00"
     },
     {
       "description": "খেলাঘর বালি ভরাট গাড়ি চুক্তি",
-      "quantity": "2",
+      "quantity": "3",
       "rate": "2800",
       "sl": 4,
-      "total": "5600.00"
+      "total": "8400.00"
     },
     {
       "description": "পাথর ৩/৪ ডাউন ভুটার এল সি  (সিএফটি)",
@@ -45,10 +45,10 @@
   ],
   "meta": {
     "date": "29/11/2026",
-    "in_words": "দুই লক্ষ ঊননব্বই হাজার তিন শত একষট্টি টাকা মাত্র।",
+    "in_words": "তিন লক্ষ দুই শত একষট্টি টাকা মাত্র।",
     "invoice_type": "Master Enterprise Pad",
     "location": "দ্য রেড টেরাস,  রানীপুর, ভবানীপুর। ",
     "ref_no": "4246"
   },
-  "updated_at": "2026-11-28T13:55:07.661Z"
+  "updated_at": "2026-11-29T03:16:21.784Z"
 }
