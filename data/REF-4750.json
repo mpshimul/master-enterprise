@@ -1,0 +1,47 @@
+{
+  "financials": {
+    "advanced": "",
+    "advanced_note": "",
+    "cash_paid": "",
+    "due_amount": "127550.00",
+    "grand_total": "127550.00"
+  },
+  "items": [
+    {
+      "description": "শাহ স্পেশাল সিমেন্ট (বস্তা)",
+      "quantity": "150",
+      "rate": "565",
+      "sl": 1,
+      "total": "84750.00"
+    },
+    {
+      "description": "নাম্বার পিকেট ইট (পিছ)",
+      "quantity": "2000",
+      "rate": "13",
+      "sl": 2,
+      "total": "26000.00"
+    },
+    {
+      "description": "ডে লেবার (শ্রমিক)",
+      "quantity": "4",
+      "rate": "700",
+      "sl": 3,
+      "total": "2800.00"
+    },
+    {
+      "description": "প্লাস্টার বালি (গাড়ি)",
+      "quantity": "1",
+      "rate": "14000",
+      "sl": 4,
+      "total": "14000.00"
+    }
+  ],
+  "meta": {
+    "date": "05/12/2026",
+    "in_words": "এক লক্ষ সাতাশ হাজার পাঁচ শত পঞ্চাশ টাকা মাত্র।",
+    "invoice_type": "Master Enterprise Pad",
+    "location": "রানিপুর, ভবানিপুর,সদর।",
+    "ref_no": "4750"
+  },
+  "updated_at": "2026-12-05T06:05:39.214Z"
+}
