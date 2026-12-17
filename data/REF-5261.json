@@ -1,0 +1,61 @@
+{
+  "financials": {
+    "advanced": "",
+    "advanced_note": "",
+    "cash_paid": "",
+    "due_amount": "539494.00",
+    "grand_total": "539494.00"
+  },
+  "items": [
+    {
+      "description": "সিমেন্ট শাহ স্পেশাল (বস্তা)",
+      "quantity": "100",
+      "rate": "560",
+      "sl": 1,
+      "total": "56000.00"
+    },
+    {
+      "description": "সিলেকশন বালি (সিএসটি)",
+      "quantity": "668",
+      "rate": "110",
+      "sl": 2,
+      "total": "73480.00"
+    },
+    {
+      "description": "প্লাস্টার মোটা বালি  (গাড়ি)",
+      "quantity": "1",
+      "rate": "18500",
+      "sl": 3,
+      "total": "18500.00"
+    },
+    {
+      "description": "১/২ পাথর সিলেট এলসি (সিএসটি)",
+      "quantity": "644",
+      "rate": "187",
+      "sl": 4,
+      "total": "120428.00"
+    },
+    {
+      "description": "১/২ পাথর সিলেট এলসি (সিএসটি)",
+      "quantity": "678",
+      "rate": "187",
+      "sl": 5,
+      "total": "126786.00"
+    },
+    {
+      "description": "সিমেন্ট  শাহ স্পেশাল (বস্তা)",
+      "quantity": "260",
+      "rate": "555",
+      "sl": 6,
+      "total": "144300.00"
+    }
+  ],
+  "meta": {
+    "date": "17/12/2026",
+    "in_words": "পাঁচ লক্ষ ঊনচল্লিশ হাজার চার শত চুরানব্বই টাকা মাত্র।",
+    "invoice_type": "Master Enterprise Pad",
+    "location": "শরিফ বাজার, বাউনি, শ্রীপুর। ",
+    "ref_no": "5261"
+  },
+  "updated_at": "2026-12-17T10:35:40.775Z"
+}
