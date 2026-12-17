@@ -3,8 +3,8 @@
     "advanced": "",
     "advanced_note": "",
     "cash_paid": "",
-    "due_amount": "89228.70",
-    "grand_total": "89228.70"
+    "due_amount": "164228.70",
+    "grand_total": "164228.70"
   },
   "items": [
     {
@@ -27,14 +27,21 @@
       "rate": "8100",
       "sl": 3,
       "total": "8100.00"
+    },
+    {
+      "description": "নাম্বার এবং পিকেট ইট (পিছ)",
+      "quantity": "6000",
+      "rate": "12.5",
+      "sl": 4,
+      "total": "75000.00"
     }
   ],
   "meta": {
     "date": "17/12/2026",
-    "in_words": "ঊননব্বই হাজার দুই শত আটাশ টাকা এবং সত্তর পয়সা মাত্র।",
+    "in_words": "এক লক্ষ চৌষট্টি হাজার দুই শত আটাশ টাকা এবং সত্তর পয়সা মাত্র।",
     "invoice_type": "Master Enterprise Pad",
     "location": "রানিপুর, ভবানিপুর, সদর।",
     "ref_no": "5157"
   },
-  "updated_at": "2026-12-17T10:20:44.702Z"
+  "updated_at": "2026-12-17T10:23:28.423Z"
 }
