@@ -3,8 +3,8 @@
     "advanced": "",
     "advanced_note": "",
     "cash_paid": "",
-    "due_amount": "539494.00",
-    "grand_total": "539494.00"
+    "due_amount": "561694.00",
+    "grand_total": "561694.00"
   },
   "items": [
     {
@@ -44,18 +44,18 @@
     },
     {
       "description": "সিমেন্ট  শাহ স্পেশাল (বস্তা)",
-      "quantity": "260",
+      "quantity": "300",
       "rate": "555",
       "sl": 6,
-      "total": "144300.00"
+      "total": "166500.00"
     }
   ],
   "meta": {
     "date": "18/12/2026",
-    "in_words": "পাঁচ লক্ষ ঊনচল্লিশ হাজার চার শত চুরানব্বই টাকা মাত্র।",
+    "in_words": "পাঁচ লক্ষ একষট্টি হাজার ছয় শত চুরানব্বই টাকা মাত্র।",
     "invoice_type": "Master Enterprise Pad",
     "location": "শরিফ বাজার, বাউনি, শ্রীপুর। ",
     "ref_no": "5262"
   },
-  "updated_at": "2026-12-18T12:34:28.575Z"
+  "updated_at": "2026-12-18T12:36:15.093Z"
 }
