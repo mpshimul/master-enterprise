@@ -1,0 +1,54 @@
+{
+  "financials": {
+    "advanced": "",
+    "advanced_note": "",
+    "cash_paid": "",
+    "due_amount": "219728.70",
+    "grand_total": "219728.70"
+  },
+  "items": [
+    {
+      "description": "নাম্বার ইট (পিছ)",
+      "quantity": "6000",
+      "rate": "12.5",
+      "sl": 1,
+      "total": "75000.00"
+    },
+    {
+      "description": "AKS রড ২০,১৬,১২,১০ মিলি  (কেজি)",
+      "quantity": "65.9",
+      "rate": "93",
+      "sl": 2,
+      "total": "6128.70"
+    },
+    {
+      "description": "বিডি বালি  (গাড়ি)",
+      "quantity": "1",
+      "rate": "8100",
+      "sl": 3,
+      "total": "8100.00"
+    },
+    {
+      "description": "নাম্বার এবং পিকেট ইট (পিছ)",
+      "quantity": "6000",
+      "rate": "12.5",
+      "sl": 4,
+      "total": "75000.00"
+    },
+    {
+      "description": "সিমেন্ট শার্ট স্পেশাল (বস্তা)",
+      "quantity": "100",
+      "rate": "555",
+      "sl": 5,
+      "total": "55500.00"
+    }
+  ],
+  "meta": {
+    "date": "17/12/2026",
+    "in_words": "দুই লক্ষ উনিশ হাজার সাত শত আটাশ টাকা এবং সত্তর পয়সা মাত্র।",
+    "invoice_type": "Master Enterprise Pad",
+    "location": "রানিপুর, ভবানিপুর, সদর।",
+    "ref_no": "5163"
+  },
+  "updated_at": "2026-12-18T12:31:05.862Z"
+}
