@@ -1,0 +1,40 @@
+{
+  "financials": {
+    "advanced": "",
+    "advanced_note": "",
+    "cash_paid": "",
+    "due_amount": "68500.00",
+    "grand_total": "68500.00"
+  },
+  "items": [
+    {
+      "description": "প্লাস্টার বালি মোটা (গাড়ি)",
+      "quantity": "1",
+      "rate": "18500",
+      "sl": 1,
+      "total": "18500.00"
+    },
+    {
+      "description": "ভাইব্রেটরি সয়েল কম্পেক্টর  (দিন)",
+      "quantity": "3",
+      "rate": "10000",
+      "sl": 2,
+      "total": "30000.00"
+    },
+    {
+      "description": "কম্পেক্টর (​লো-বেড ট্রেলার ভাড়া)",
+      "quantity": "1",
+      "rate": "20000",
+      "sl": 3,
+      "total": "20000.00"
+    }
+  ],
+  "meta": {
+    "date": "27/12/2026",
+    "in_words": "আটষট্টি হাজার পাঁচ শত টাকা মাত্র।",
+    "invoice_type": "Master Enterprise Pad",
+    "location": "শরিফ বাজার, বাউনি,শ্রীপুর। ",
+    "ref_no": "6465"
+  },
+  "updated_at": "2026-12-26T15:27:02.984Z"
+}
