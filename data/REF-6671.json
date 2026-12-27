@@ -3,8 +3,8 @@
     "advanced": "",
     "advanced_note": "",
     "cash_paid": "",
-    "due_amount": "0.00",
-    "grand_total": "0.00"
+    "due_amount": "322000.00",
+    "grand_total": "322000.00"
   },
   "items": [
     {
@@ -12,36 +12,29 @@
       "quantity": "20000",
       "rate": "12.5",
       "sl": 1,
-      "total": "0.00"
+      "total": "250000.00"
     },
     {
       "description": "প্লাস্টার বালি মোটা (গাড়ি)",
       "quantity": "1",
       "rate": "16500",
       "sl": 2,
-      "total": "0.00"
+      "total": "16500.00"
     },
     {
       "description": "সিমেন্ট শাহ স্পেশাল (বস্তা)",
       "quantity": "100",
       "rate": "555",
       "sl": 3,
-      "total": "0.00"
-    },
-    {
-      "description": "পানির ট্যাংকি উত্তোলন (চুক্তি)",
-      "quantity": "1",
-      "rate": "5000",
-      "sl": 4,
-      "total": "0.00"
+      "total": "55500.00"
     }
   ],
   "meta": {
     "date": "27/12/2026",
-    "in_words": "",
+    "in_words": "তিন লক্ষ 바이শ হাজার টাকা মাত্র।",
     "invoice_type": "Master Enterprise Pad",
     "location": "রানিপুর,ভবানীপুর, সদর, গাজীপুর ",
     "ref_no": "6671"
   },
-  "updated_at": "2026-12-26T15:41:38.545Z"
+  "updated_at": "2026-12-27T04:55:13.482Z"
 }
