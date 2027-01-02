@@ -1,0 +1,33 @@
+{
+  "financials": {
+    "advanced": "",
+    "advanced_note": "",
+    "cash_paid": "",
+    "due_amount": "505203.00",
+    "grand_total": "505203.00"
+  },
+  "items": [
+    {
+      "description": "সিমেন্ট শাহ স্পেশাল (বস্তা)",
+      "quantity": "100",
+      "rate": "555",
+      "sl": 1,
+      "total": "55500.00"
+    },
+    {
+      "description": "KSML রড ১০ মিলি- ৩৫১৭ kg, ১৬ মিলি ১৪৭৯.৭",
+      "quantity": "4996.7",
+      "rate": "90",
+      "sl": 2,
+      "total": "449703.00"
+    }
+  ],
+  "meta": {
+    "date": "03/01/2027",
+    "in_words": "পাঁচ লক্ষ পাঁচ হাজার দুই শত তিন টাকা মাত্র।",
+    "invoice_type": "Master Enterprise Pad",
+    "location": "রানিপুর, ভবানিপুর, সদর গাজীপুর।",
+    "ref_no": "7374"
+  },
+  "updated_at": "2027-01-02T12:13:59.489Z"
+}
